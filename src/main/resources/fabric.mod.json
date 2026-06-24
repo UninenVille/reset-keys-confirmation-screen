@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "reset-keys-confirmation-screen",
+  "version": "${version}",
+  "name": "Reset Keys Confirmation Screen",
+  "description": "You will be prompted with a confirmation screen before resetting all keybindings.",
+  "authors": [
+    "UninenVille"
+  ],
+  "contact": {
+    "homepage": "https://modrinth.com/mod/reset-keys-confirmation-screen",
+    "issues": "https://github.com/UninenVille/reset-keys-confirmation-screen/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/reset-keys-confirmation-screen/icon.png",
+  "environment": "client",
+  "mixins": [
+    "reset-keys-confirmation-screen.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": "*",
+    "minecraft": ">=26.1"
+  }
+}
